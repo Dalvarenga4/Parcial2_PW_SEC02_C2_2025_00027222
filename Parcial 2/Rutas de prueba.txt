@@ -1,0 +1,11 @@
+rutas de prueba:
+
+http://localhost:3130/cuentas?isActive=true
+
+http://localhost:3130/cuentas?isActive=false
+
+http://localhost:3130/cuentas?queryParam=male&isActive=true
+
+http://localhost:3130/cuentas?queryParam=miguel
+
+http://localhost:3130/cuentas/extra/balance
